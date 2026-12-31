@@ -20,5 +20,11 @@ Xcursor.theme: Cosmic
 Xcursor.size: 48
 ``` 
 
-Then run `xrdb -merge ~/.Xresources` and restart Steam. You may need to further adjust these values but should now see better scaling and a Cosmic-themed cursor.
+Then restart Steam:
+
+```
+xrdb -merge ~/.Xresources
+```
+
+You may need to further adjust these values but should now see better scaling and a Cosmic-themed cursor. These values will also apply to any other X11 apps you run.
 
